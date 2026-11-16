@@ -27,7 +27,8 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "0.165.0"
+          # Keep within Blowfish's supported Hugo range.
+          hugo-version: "0.167.0"
           extended: true
 
       - uses: actions/cache@v6

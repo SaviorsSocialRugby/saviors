@@ -11,10 +11,12 @@ tags:
 showDate: false
 showHeadingAnchors: false
 showHero: false
-hideFeatureImage: true
+featureimage: featured.jpg
 weight: 1
 draft: false
 ---
+
+![Saviors Social Rugby vs Highlanders Formigine Rugby — Autumn Cup, 22 novembre 2026 alle 14:30, Molino 100 Stadium](./featured.jpg)
 
 **Saviors Social Rugby ASD vs Highlanders Formigine Rugby**
 

@@ -39,19 +39,21 @@ giteaDefaultServer = "https://git.fsfe.org"
 forgejoDefaultServer = "https://v11.next.forgejo.org"
 
 [next_match]
+home = "Ravenna Rugby FC"
+home_logo = "ravenna.png"
+visitors = "Saviors Social Rugby"
+visitors_logo = "saviors.png"
+kickoff = "2026-12-06T14:30:00+01:00"
+competition = "Serie C Regionale"
+venue = "Campo Dribbling, Via Isonzo 22, Ravenna (RA)"
+
+[last_match]
 home = "Saviors Social Rugby"
 home_logo = "saviors.png"
 visitors = "Highlanders Formigine Rugby"
 visitors_logo = "highlanders.png"
-kickoff = "2026-11-22T14:30:00+01:00"
-
-[last_match]
-home = "Giallo Dozza Bologna"
-home_logo = "dozza.png"
-visitors = "Saviors Social Rugby"
-visitors_logo = "saviors.png"
-result = "5 - 58"
-when_where = "2ᵃ partita Autumn Cup - 31/10/2026 14:30 @ Casa circondariale “Rocco D’Amato” (Dozza), Via del Gomito 2, 40127 Bologna (BO)"
+result = "17 - 15"
+when_where = "3ᵃ partita Autumn Cup - 22/11/2026 14:30 @ Molino Cento, Via Roversano 2815, Cesena (FC)"
 
 #[[sponsors]]
 #name = "Smart Security"

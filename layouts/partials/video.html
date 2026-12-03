@@ -40,23 +40,6 @@
     }
   }
 
-  .hero-cta-primary {
-    background-color: rgb(28, 138, 55);
-  }
-
-  .hero-cta-primary:hover {
-    background-color: rgb(21, 107, 43);
-  }
-
-  .hero-cta-secondary {
-    background-color: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.7);
-  }
-
-  .hero-cta-secondary:hover {
-    background-color: rgba(255, 255, 255, 0.2);
-  }
-
   /* Plain CSS, not Tailwind utility classes: this theme ships with a
      pre-compiled main.css bundle (see head.html: resources.Get
      "css/compiled/main.css") that Hugo copies as-is rather than rebuilding
@@ -68,8 +51,8 @@
     inset-inline: 0;
     top: 0;
     bottom: auto;
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 8rem));
     justify-content: center;
     gap: 0.5rem;
     padding-inline: 1rem;
@@ -80,6 +63,7 @@
     .hero-cta-row {
       top: auto;
       bottom: 0;
+      grid-template-columns: repeat(3, 9rem);
       gap: 1rem;
       padding-inline: 0;
       padding-top: 0;
@@ -88,8 +72,23 @@
   }
 
   .hero-cta-btn {
-    padding: 0.4rem 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.4rem 0.5rem;
+    background-color: rgb(24, 125, 51);
     font-size: 0.7rem;
+    text-align: center;
+  }
+
+  .hero-cta-btn:hover {
+    background-color: rgb(21, 107, 43);
+  }
+
+  .hero-cta-btn:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
   }
 
   @media screen and (min-width: 1024px) {
@@ -105,21 +104,21 @@
     </video>
     <div class="absolute inset-0 hero-scrim"></div>
     <div class="hero-cta-row">
-        <a
-            href="{{ "training" | relLangURL }}"
-            class="hero-cta-primary hero-cta-btn rounded-full font-bold text-white shadow-lg transition-colors">
-            Allenamenti
-        </a>
         {{ range where .Site.Menus.main "Name" "Senior" }}
         <a
             href="{{ .URL }}"
-            class="hero-cta-secondary hero-cta-btn rounded-full font-bold text-white backdrop-blur transition-colors">
+            class="hero-cta-btn rounded-full font-bold text-white shadow-lg transition-colors">
             Campionato
         </a>
         {{ end }}
         <a
+            href="{{ "training" | relLangURL }}"
+            class="hero-cta-btn rounded-full font-bold text-white shadow-lg transition-colors">
+            Allenamenti
+        </a>
+        <a
             href="{{ "contatti" | relLangURL }}"
-            class="hero-cta-secondary hero-cta-btn rounded-full font-bold text-white backdrop-blur transition-colors">
+            class="hero-cta-btn rounded-full font-bold text-white shadow-lg transition-colors">
             Contatti
         </a>
     </div>

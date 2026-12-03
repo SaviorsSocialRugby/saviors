@@ -44,6 +44,6 @@ Classifica in aggiornamento.
 
 ## Allenamenti
 
-Martedì, mercoledì e venerdì dalle **19:30 alle 21:15** al Molino Cento, in Via Roversano 2815, Cesena (FC).
+Martedì e venerdì dalle **19:30 alle 21:15** al Molino Cento, in Via Roversano 2815, Cesena (FC).
 
 ![](./training.jpg)

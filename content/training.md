@@ -14,6 +14,8 @@ tags:
 
 Via Roversano, 2815, 47521 Cesena FC
 
+Martedì e venerdì dalle **19:30 alle 21:15**.
+
 ![](../images/training.jpg)
 
 <!-- <iframe width="100%" height="450" frameborder="0" style="border:0" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed/v1/place?key=AIzaSyCq4fwXsWGIKvLQr7bNfqxs8BITQKs4UnU&q=Saviors+Social+Rugby+-+Club+House+e+Campo+da+gioco&maptype=satellite&zoom=17" allowfullscreen> </iframe> -->

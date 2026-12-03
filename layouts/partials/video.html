@@ -69,6 +69,7 @@
     top: 0;
     bottom: auto;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 0.5rem;
     padding-inline: 1rem;
@@ -109,6 +110,13 @@
             class="hero-cta-primary hero-cta-btn rounded-full font-bold text-white shadow-lg transition-colors">
             Allenamenti
         </a>
+        {{ range where .Site.Menus.main "Name" "Senior" }}
+        <a
+            href="{{ .URL }}"
+            class="hero-cta-secondary hero-cta-btn rounded-full font-bold text-white backdrop-blur transition-colors">
+            Campionato
+        </a>
+        {{ end }}
         <a
             href="{{ "contatti" | relLangURL }}"
             class="hero-cta-secondary hero-cta-btn rounded-full font-bold text-white backdrop-blur transition-colors">

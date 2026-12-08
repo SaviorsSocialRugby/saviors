@@ -39,21 +39,23 @@ giteaDefaultServer = "https://git.fsfe.org"
 forgejoDefaultServer = "https://v11.next.forgejo.org"
 
 [next_match]
+home = "Saviors Social Rugby"
+home_logo = "saviors.png"
+visitors = "Romagna RFC n. 2"
+visitors_logo = "romagna.png"
+kickoff = "2026-12-13T14:30:00+01:00"
+competition = "2ᵃ Andata Serie C Regionale"
+venue = "Molino Cento, Via Roversano 2815, Cesena (FC)"
+
+[last_match]
 home = "Ravenna Rugby FC"
 home_logo = "ravenna.png"
 visitors = "Saviors Social Rugby"
 visitors_logo = "saviors.png"
+result = "40 - 0"
 kickoff = "2026-12-06T14:30:00+01:00"
-competition = "Serie C Regionale"
+competition = "1ᵃ Andata Serie C Regionale"
 venue = "Campo Dribbling, Via Isonzo 22, Ravenna (RA)"
-
-[last_match]
-home = "Saviors Social Rugby"
-home_logo = "saviors.png"
-visitors = "Highlanders Formigine Rugby"
-visitors_logo = "highlanders.png"
-result = "17 - 15"
-when_where = "3ᵃ partita Autumn Cup - 22/11/2026 14:30 @ Molino Cento, Via Roversano 2815, Cesena (FC)"
 
 #[[sponsors]]
 #name = "Smart Security"
@@ -121,7 +123,7 @@ showReadingTime = false
 showTableOfContents = false
 # showRelatedContent = false
 # relatedContentLimit = 3
-showCategoryOnly = false # use showTaxonomies OR showCategoryOnly, not both
+showCategoryOnly = false  # use showTaxonomies OR showCategoryOnly, not both
 showTaxonomies = true
 showAuthorsBadges = false
 showWordCount = false

@@ -33,7 +33,11 @@
   </section>
   <div style="background-color: #1c8a37" class="h-[2px] mt-4 mb-2"></div>
   <div class="flex items-center justify-center">
-      <p class="text-sm h-full text-center">{{ $match.when_where }}</p>
+      <p class="text-sm h-full text-center">
+          {{- with $match.competition }}{{ . }}{{ end -}}
+          {{- with $match.kickoff }}{{ if $match.competition }} - {{ end }}{{ dateFormat "02/01/2006 15:04" . }}{{ end -}}
+          {{- with $match.venue }}{{ if or $match.competition $match.kickoff }} @ {{ end }}{{ . }}{{ end -}}
+      </p>
   </div>
 </div>
 {{end}}

@@ -1,25 +1,23 @@
 ---
-title: "Prossimo Match: Ravenna Rugby FC vs Saviors"
-date: "2026-12-03"
+title: "Prossimo Match: Saviors vs Romagna RFC n. 2"
+date: "2026-12-08"
 sharingLinks:
   - facebook
   - whatsapp
   - telegram
 tags:
   - Saviors
-  - Ravenna Rugby FC
+  - Romagna RFC n. 2
 showDate: false
 showHeadingAnchors: false
 showHero: false
-featureimage: featured.jpg
+featureimage: featured.png
 weight: 1
 draft: false
 ---
 
-![Ravenna Rugby FC vs Saviors Social Rugby, 6 dicembre 2026 alle 14:30, Campo Dribbling](./featured.jpg)
+**Saviors Social Rugby ASD vs Romagna RFC n. 2**
 
-**Ravenna Rugby FC vs Saviors Social Rugby ASD**
-
-| Giornata  | Data       | Orario | Casa             | Ospiti                       | Campo                                       |
-| --------- | ---------- | ------ | ---------------- | ---------------------------- | ------------------------------------------- |
-| 1ᵃ Andata | 06/12/2026 | 14:30  | Ravenna Rugby FC | **Saviors Social Rugby ASD** | Campo Dribbling, Via Isonzo 22, Ravenna (RA) |
+| Giornata  | Data       | Orario | Casa                         | Ospiti           | Campo                                              |
+| --------- | ---------- | ------ | ---------------------------- | ---------------- | -------------------------------------------------- |
+| 2ᵃ Andata | 13/12/2026 | 14:30  | **Saviors Social Rugby ASD** | Romagna RFC n. 2 | Molino Cento, Via Roversano 2815, Cesena (FC)       |

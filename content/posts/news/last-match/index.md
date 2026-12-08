@@ -1,13 +1,13 @@
 ---
-title: "Ultimo Match: Saviors 17 - 15 Highlanders Formigine"
-date: "2026-11-22"
+title: "Ultimo Match: Ravenna Rugby FC 40 - 0 Saviors"
+date: "2026-12-06"
 sharingLinks:
   - facebook
   - whatsapp
   - telegram
 tags:
   - Saviors
-  - Highlanders Formigine Rugby
+  - Ravenna Rugby FC
 showDate: false
 showHeadingAnchors: false
 showHero: false
@@ -16,10 +16,10 @@ weight: 1
 draft: false
 ---
 
-![Saviors Social Rugby 17 - 15 Highlanders Formigine Rugby, terza partita di Autumn Cup](./featured.jpg)
+![Risultato finale: Ravenna Rugby FC 40 - 0 Saviors Social Rugby](./featured.jpg)
 
-**Saviors Social Rugby ASD 17 - 15 Highlanders Formigine Rugby**
+**Ravenna Rugby FC 40 - 0 Saviors Social Rugby ASD**
 
-| Giornata              | Data       | Orario | Casa                         | Ospiti                      | Campo                                        | Risultato   |
-| --------------------- | ---------- | ------ | ---------------------------- | --------------------------- | -------------------------------------------- | ----------- |
-| 3ᵃ partita Autumn Cup | 22/11/2026 | 14:30  | **Saviors Social Rugby ASD** | Highlanders Formigine Rugby | Molino Cento, Via Roversano 2815, Cesena (FC) | **17 - 15** |
+| Giornata  | Data       | Orario | Casa             | Ospiti                       | Campo                                          | Risultato  |
+| --------- | ---------- | ------ | ---------------- | ---------------------------- | ---------------------------------------------- | ---------- |
+| 1ᵃ Andata | 06/12/2026 | 14:30  | Ravenna Rugby FC | **Saviors Social Rugby ASD** | Campo Dribbling, Via Isonzo 22, Ravenna (RA)   | **40 - 0** |

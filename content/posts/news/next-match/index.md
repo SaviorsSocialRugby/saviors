@@ -11,10 +11,12 @@ tags:
 showDate: false
 showHeadingAnchors: false
 showHero: false
-featureimage: featured.png
+featureimage: featured.jpg
 weight: 1
 draft: false
 ---
+
+![Locandina di Saviors Social Rugby contro Romagna RFC n. 2, domenica 13 dicembre alle 14:30 al Molino Cento](./featured.jpg)
 
 **Saviors Social Rugby ASD vs Romagna RFC n. 2**
 

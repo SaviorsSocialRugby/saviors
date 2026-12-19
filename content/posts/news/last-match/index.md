@@ -1,24 +1,27 @@
 ---
-title: "Ultimo Match: Ravenna Rugby FC 40 - 0 Saviors"
-date: "2026-12-06"
+title: "Ultimo Match: Saviors 17 - 48 Romagna RFC n. 2"
+date: "2026-12-13"
 sharingLinks:
   - facebook
   - whatsapp
   - telegram
 tags:
   - Saviors
-  - Ravenna Rugby FC
+  - Romagna RFC n. 2
 showDate: false
 showHeadingAnchors: false
 showHero: false
+featureimage: featured.jpg
 weight: 1
 draft: false
 ---
 
-[](./featured.jpg)
+![Risultato finale: Saviors Social Rugby 17–48 Romagna RFC n. 2](./featured.jpg)
 
-**Ravenna Rugby FC 40 - 0 Saviors Social Rugby ASD**
+**Saviors Social Rugby ASD 17 - 48 Romagna RFC n. 2**
 
-| Giornata  | Data       | Orario | Casa             | Ospiti                       | Campo                                        | Risultato  |
-| --------- | ---------- | ------ | ---------------- | ---------------------------- | -------------------------------------------- | ---------- |
-| 1ᵃ Andata | 06/12/2026 | 14:30  | Ravenna Rugby FC | **Saviors Social Rugby ASD** | Campo Dribbling, Via Isonzo 22, Ravenna (RA) | **40 - 0** |
+| Giornata | Data | Orario | Casa | Ospiti | Campo | Risultato |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2ᵃ Andata | 13/12/2026 | 14:30 | **Saviors Social Rugby ASD** | Romagna RFC n. 2 | Molino Cento, Via Roversano 2815, Cesena (FC) | **17 - 48** |
+
+[Risultato su Instagram](https://www.instagram.com/saviors_social_rugby/p/DhBnDutsCD-/)
